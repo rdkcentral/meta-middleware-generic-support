@@ -116,6 +116,7 @@ RDEPENDS:${PN} = " \
     entservices-devicesettings \
     rdksysctl \
     rdkversion \
+    tts-provider-xfinityos \
     rdmagent \
     reboot-manager \
     rfc \
