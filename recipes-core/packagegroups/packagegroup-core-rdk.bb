@@ -84,9 +84,7 @@ rdkcertconfig \
 rdkfwupgrader \
 rdkwindowmanager \
 rfc \
-rialto \
-rialto-gstreamer \
-rialto-ocdm \
+${@bb.utils.contains('DISTRO_FEATURES', 'enable_rialto','rialto-client rialto-server rialto-servermanager rialto-gstreamer rialto-ocdm', '', d) } \
 sysint \
 systemd \
 systimemgr \
@@ -119,4 +117,5 @@ entservices-cryptography \
 gst-plugins-rdk \
 breakpad-wrapper \
 tr69hostif \
+dropbear \
 "
