@@ -15,3 +15,6 @@ PR:pn-chrony = "r0"
 PACKAGE_ARCH:pn-chrony = "${MIDDLEWARE_ARCH}"
 
 PACKAGE_ARCH:pn-packagegroup-youtube-widgets = "${MIDDLEWARE_ARCH}"
+
+PR:pn-rdkperf ?= "r0"
+PACKAGE_ARCH:pn-rdkperf ?= "${MIDDLEWARE_ARCH}"
