@@ -25,5 +25,14 @@ RDEPENDS:${PN} = " \
     telemetry \
     wpeframework \
     wpeframework-clientlibraries \
+    entservices-avinput \
+    entservices-devicesettings \
+    entservices-powermanager \
     entservices-ledcontrol \
+    entservices-avoutput \
+    entservices-deviceinfo \
+    entservices-hdcpprofile \
+    entservices-displaysettings \
+    entservices-framerate \
+    entservices-systemmode \
     "
