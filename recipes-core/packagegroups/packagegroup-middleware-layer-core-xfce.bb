@@ -34,4 +34,5 @@ RDEPENDS:${PN} = " \
     entservices-hdcpprofile \
     entservices-displaysettings \
     entservices-framerate \
+    entservices-systemmode \
     "
