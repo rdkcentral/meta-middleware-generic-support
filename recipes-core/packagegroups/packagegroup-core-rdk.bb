@@ -97,6 +97,8 @@ wpeframework-clientlibraries \
 wpeframework-extensions \
 wpeframework-ui \
 ${@bb.utils.contains('DISTRO_FEATURES', 'enable_bolt_apps', '', 'wpe-webkit', d)} \
+entservices-tools \
+entservices-helpers \
 "
 
 RDEPENDS:${PN}:append = " \
@@ -118,4 +120,10 @@ gst-plugins-rdk \
 breakpad-wrapper \
 tr69hostif \
 dropbear \
+${@bb.utils.contains('DISTRO_FEATURES', 'sceneset', " sceneset ", "", d)} \
+virtual/ca-certificates-trust-store \
+iarm-event-sender \
+rdk-gstreamer-utils \
+logrotate \
+tzdata \
 "
