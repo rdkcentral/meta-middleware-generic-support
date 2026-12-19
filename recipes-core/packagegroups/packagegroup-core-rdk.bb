@@ -20,18 +20,18 @@ PR = "r0"
 RDEPENDS:${PN} = " \
 bluetooth-core \
 bluetooth-mgr \
-breakpad-wrapper \
 cimplog \
 commonutilities \
+ctrlm-headers \
 ctrlm-main \
-dbus \
 devicesettings \
 dobby \
 dobby-thunderplugin \
 entservices-apis \
 entservices-appgateway \
+entservices-rdkappmanagers \
 entservices-avinput \
-entservices-avoutput \
+entservices-avpoutput \
 entservices-connectivity \
 entservices-devicediagnostics \
 entservices-deviceinfo \
@@ -55,7 +55,7 @@ entservices-peripherals \
 entservices-persistentstore \
 entservices-playerinfo \
 entservices-powermanager \
-entservices-rdkappmanagers \
+rdkwindowmanager \
 entservices-remotecontrol \
 entservices-resourcemanager \
 entservices-runtime \
@@ -68,62 +68,37 @@ entservices-usbmassstorage \
 entservices-userpreferences \
 entservices-usersettings \
 entservices-voicecontrol \
-entservices-warehouse \
 entservices-xcast \
 hdmicec \
 iarmbus \
 libsyswrapper \
 libunpriv \
 memcr \
-openssl \
-protobuf \
 rbus \
-${@bb.utils.contains('DISTRO_FEATURES', 'enable_bolt_apps', '', 'rdk-browserlauncher', d)} \
-rdk-logger \
 rdkcertconfig \
 rdkfwupgrader \
-rdkwindowmanager \
+rdk-logger \
 rfc \
-${@bb.utils.contains('DISTRO_FEATURES', 'enable_rialto','rialto-client rialto-server rialto-servermanager rialto-gstreamer rialto-ocdm', '', d) } \
 sysint \
-systemd \
 systimemgr \
 telemetry \
 thunderjs \
-trower-base64 \
 wdmp-c \
 wpeframework \
 wpeframework-clientlibraries \
 wpeframework-extensions \
 wpeframework-ui \
-${@bb.utils.contains('DISTRO_FEATURES', 'enable_bolt_apps', '', 'wpe-webkit', d)} \
-entservices-tools \
-entservices-helpers \
+${@bb.utils.contains('DISTRO_FEATURES', 'enable_bolt_apps', '', 'wpe-webkit ', d)} \
+${@bb.utils.contains('DISTRO_FEATURES', 'enable_rialto','rialto-client rialto-server rialto-servermanager rialto-gstreamer rialto-ocdm', '', d) } \
 "
 
+# Core OSS components
 RDEPENDS:${PN}:append = " \
-xdial \
-networkmanager-plugin \
-networkmanager \
-rdkwpasupplicantconfig \
-iarmmgrs \
-libchronyctl \
-systimemgrfactory \
-systimemgrinetrface \
-thunder-plugin-activator \
-thunderstartupservices \
-rdkversion \
-wpeframework-ocdm-playready-rdk \
-wpeframework-ocdm-widevine \
-entservices-cryptography \
-gst-plugins-rdk \
-breakpad-wrapper \
-tr69hostif \
-dropbear \
-${@bb.utils.contains('DISTRO_FEATURES', 'sceneset', " sceneset ", "", d)} \
-virtual/ca-certificates-trust-store \
-iarm-event-sender \
-rdk-gstreamer-utils \
-logrotate \
-tzdata \
+bluez5 \
+dbus \
+openssl \
+protobuf \
+systemd \
+trower-base64 \
+wayland \
 "
