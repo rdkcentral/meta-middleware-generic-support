@@ -31,7 +31,7 @@ entservices-apis \
 entservices-appgateway \
 entservices-rdkappmanagers \
 entservices-avinput \
-entservices-avpoutput \
+entservices-avoutput \
 entservices-connectivity \
 entservices-devicediagnostics \
 entservices-deviceinfo \
