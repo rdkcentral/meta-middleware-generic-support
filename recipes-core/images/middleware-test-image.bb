@@ -8,7 +8,8 @@ inherit manifest-srcuri
 
 IMAGE_INSTALL = " \
                  packagegroup-vendor-layer \
-                 packagegroup-middleware-layer \
+                 packagegroup-middleware-core-rdk \
+                 packagegroup-middleware-required \
                  "
 
 IMAGE_ROOTFS_SIZE ?= "8192"
