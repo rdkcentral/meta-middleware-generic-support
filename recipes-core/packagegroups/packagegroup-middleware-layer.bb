@@ -113,7 +113,7 @@ RDEPENDS:${PN} = " \
     entservices-hdmicecsink \
     entservices-tools \
     entservices-devicesettings \
-    entservices-dabadapter \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'enable-dabadapter', 'entservices-dabadapter', '', d)} \
     rdksysctl \
     rdkversion \
     rdmagent \
