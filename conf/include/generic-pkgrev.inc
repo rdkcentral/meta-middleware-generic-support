@@ -94,7 +94,7 @@ PV:pn-bluetooth-mgr = "1.0.8.2"
 PR:pn-bluetooth-mgr = "r4"
 PACKAGE_ARCH:pn-bluetooth-mgr = "${MIDDLEWARE_ARCH}"
 
-PV:pn-commonutilities = "1.4.4"
+PV:pn-commonutilities = "1.4.4.1"
 PR:pn-commonutilities = "r0"
 PACKAGE_ARCH:pn-commonutilities = "${MIDDLEWARE_ARCH}"
 
