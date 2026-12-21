@@ -113,6 +113,7 @@ RDEPENDS:${PN} = " \
     entservices-hdmicecsink \
     entservices-tools \
     entservices-devicesettings \
+    entservices-dabadapter \
     rdksysctl \
     rdkversion \
     rdmagent \
