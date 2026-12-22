@@ -56,6 +56,7 @@ RDEPENDS:${PN} = " \
     packagemanager \
     parodus \
     ${@bb.utils.contains('DISTRO_FEATURES', 'build_external_player_interface', "player-interface", "", d)} \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'enable_tts_provider', "entservices-texttospeech", "", d)} \
     rbus \
     rdk-logger \
     rdkat \
