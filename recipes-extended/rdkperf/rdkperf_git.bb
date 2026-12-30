@@ -27,7 +27,8 @@ USE_RDKPERF_SERVICE = "${@bb.utils.contains('DISTRO_FEATURES', 'rdkperf_service'
 SRC_URI = "git://github.com/rdkcentral/rdkperf;protocol=https;branch=feature/RDKEMW-27200-rdkperf-prxoy-impl"
 
 #SRCREV = "d802d561c4a2a4456403d572da75e73032d48d91"
-SRCREV = "e46903e98d376b42f441a7f91707ddd1396042e8"
+#SRCREV = "e46903e98d376b42f441a7f91707ddd1396042e8"
+SRCREV = "1e12ef45b3740d97f92e9bf95c7a78aab22a2b8a"
 
 PACKAGE_ARCH:pn-rdkperf ?= "${MIDDLEWARE_ARCH}"
 
@@ -35,6 +36,8 @@ PV = "1.0.0+git${SRCPV}"
 PR ?= "r0"
 S = "${WORKDIR}/git"
 
+# Can be removed once recipe removed from OSS layer
+DEFAULT_PREFERENCE = "1"
 
 RDKPERF_BUILD_FLAGS += "${@bb.utils.contains('DISTRO_FEATURES', 'rdkperf_service', "ENABLE_PERF_REMOTE=1", "", d)}"
 
