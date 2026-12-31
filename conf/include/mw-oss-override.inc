@@ -6,8 +6,6 @@ PR:pn-librsvg = "r0"
 PACKAGE_ARCH:pn-librsvg = "${MIDDLEWARE_ARCH}"
 
 PACKAGE_ARCH:pn-libflac = "${MIDDLEWARE_ARCH}"
-PACKAGE_ARCH:pn-libmicrohttpd = "${MIDDLEWARE_ARCH}"
-PACKAGE_ARCH:pn-libyaml = "${MIDDLEWARE_ARCH}"
 
 # Release Eyil's patched transport and its runtime dependency with middleware.
 PACKAGE_ARCH:pn-zeromq = "${MIDDLEWARE_ARCH}"
